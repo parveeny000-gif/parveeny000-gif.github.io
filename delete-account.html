@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account &amp; Data — Ghar Khata: Rent, Milk, Rashan</title>
+  <meta name="description" content="Official account and data deletion instructions for Ghar Khata: Rent, Milk, Rashan (Android)." />
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #5a677a;
+      --primary: #0b6e4f;
+      --primary-soft: #eaf7f0;
+      --primary-border: #bfe3d1;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+      --danger-border: #fecaca;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #151e2e;
+        --border: #263246;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --primary: #34d399;
+        --primary-soft: #0b2e22;
+        --primary-border: #1e493a;
+        --danger: #f87171;
+        --danger-soft: #311519;
+        --danger-border: #5c2229;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b6e4f, #0d9468);
+      color: #ffffff;
+      padding: 28px 24px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+
+    header .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      line-height: 1.25;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 15px;
+      opacity: 0.92;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+
+    h3 {
+      margin: 14px 0 6px;
+      font-size: 15px;
+    }
+
+    p {
+      margin: 0 0 10px;
+      font-size: 15px;
+    }
+
+    ul, ol {
+      margin: 6px 0 10px;
+      padding-left: 20px;
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .option-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+      margin-bottom: 8px;
+    }
+
+    .path-box {
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--primary);
+      margin: 10px 0 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: #0b6e4f;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .btn:hover {
+      background: #095c42;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 600px) {
+      .split {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .pill-card {
+      border-radius: 12px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+    }
+
+    .pill-card.deleted {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+    }
+
+    .pill-card.deleted h3 {
+      color: var(--danger);
+      margin-top: 0;
+    }
+
+    .pill-card.retained {
+      background: var(--primary-soft);
+      border-color: var(--primary-border);
+    }
+
+    .pill-card.retained h3 {
+      color: var(--primary);
+      margin-top: 0;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      background: var(--primary-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">Google Play Data Safety</div>
+      <h1>Account &amp; Data Deletion</h1>
+      <p>Ghar Khata: Rent, Milk, Rashan (Android)</p>
+    </header>
+
+    <section class="card">
+      <p>
+        You can permanently delete your <strong>Ghar Khata: Rent, Milk, Rashan</strong> account and associated household data at any time using either of the two options below.
+      </p>
+    </section>
+
+    <section class="card">
+      <span class="option-tag">Option 1 • In-App (Immediate)</span>
+      <h2>Delete Directly Inside GharKhata</h2>
+      <p>For the fastest, immediate permanent erasure of all local household records on your device:</p>
+      <div class="path-box">
+        Open GharKhata &rarr; Settings &rarr; Data Safety &amp; Account Deletion &rarr; Tap &ldquo;Delete My Account &amp; Erase All Data&rdquo;
+      </div>
+      <p class="muted">
+        Confirm the prompt to immediately and permanently erase your local household records from the app.
+      </p>
+    </section>
+
+    <section class="card">
+      <span class="option-tag">Option 2 • Email Request</span>
+      <h2>Request Full or Partial Deletion by Email</h2>
+      <p>
+        If you no longer have the app installed, want to request <strong>full account/cloud-linked deletion</strong>, or want to request <strong>partial data deletion</strong>, send an email with:
+      </p>
+      <ul>
+        <li><strong>To:</strong> <a href="mailto:smartbharatapps@gmail.com">smartbharatapps@gmail.com</a></li>
+        <li><strong>Subject:</strong> <code>Account Deletion Request - Ghar Khata</code></li>
+        <li><strong>Body:</strong> Include the Google email address linked to your GharKhata account and specify whether you want full account deletion or which specific data to delete.</li>
+      </ul>
+      <p>
+        Requests are typically processed within <strong>7 business days</strong> (and no later than <strong>30 days</strong>).
+      </p>
+      <a class="btn" href="mailto:smartbharatapps@gmail.com?subject=Account%20Deletion%20Request%20-%20Ghar%20Khata&amp;body=Please%20delete%20my%20Ghar%20Khata%20account%20and%20associated%20data.%0A%0ALinked%20Google%20email%3A%20%0ARequest%20type%20(Full%20deletion%20%2F%20Partial%20deletion)%3A%20">
+        Email Deletion Request
+      </a>
+    </section>
+
+    <section class="card">
+      <h2>Data Deleted vs. Data Retained</h2>
+      <div class="split">
+        <div class="pill-card deleted">
+          <h3>Permanently Deleted</h3>
+          <ul>
+            <li>Grocery / Rashan lists and history</li>
+            <li>Household expenses (Ghar Kharcha)</li>
+            <li>Vendor attendance logs (Milk, Maid, etc.)</li>
+            <li>Rent &amp; tenant records (Kirayedar)</li>
+            <li>Group Split bills and balances</li>
+            <li>Daily Commute rooms and rides</li>
+            <li>Personal Udhaar / Khata ledger</li>
+            <li>Cylinder &amp; RO maintenance records</li>
+            <li>Local auto-checkpoints / backups</li>
+            <li>Account-linked cloud records</li>
+          </ul>
+        </div>
+        <div class="pill-card retained">
+          <h3>Retained / Third-Party Data</h3>
+          <ul>
+            <li>
+              <strong>Support verification emails:</strong> Deletion request emails sent to <code>smartbharatapps@gmail.com</code> may be kept for up to <strong>90 days</strong> for verification and support records, then deleted.
+            </li>
+            <li>
+              <strong>Google AdMob data:</strong> Advertising data collected by Google AdMob is governed by
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a>.
+              You can reset or delete your Advertising ID anytime in Android Settings (<em>Settings &rarr; Privacy &rarr; Ads</em> or <em>Settings &rarr; Google &rarr; Ads</em>).
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Ghar Khata: Rent, Milk, Rashan &bull; Developer Contact: <a href="mailto:smartbharatapps@gmail.com">smartbharatapps@gmail.com</a></p>
+      <p>Last updated: December 2026</p>
+    </footer>
+  </main>
+</body>
+</html>
